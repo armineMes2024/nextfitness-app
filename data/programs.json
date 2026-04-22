@@ -1,0 +1,22 @@
+[
+  { "id": 1, "title": "Fat Burn", "image": "https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=80" },
+  { "id": 2, "title": "Muscle Gain", "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" },
+  { "id": 3, "title": "Yoga Flow", "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" },
+  { "id": 4, "title": "CrossFit Power", "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80" },
+  { "id": 5, "title": "HIIT Training", "image": "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" },
+  { "id": 6, "title": "Stretching", "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" },
+  { "id": 7, "title": "Abs Workout", "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80" },
+  { "id": 8, "title": "Cardio Blast", "image": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80" },
+  { "id": 9, "title": "Full Body", "image": "https://images.unsplash.com/photo-1526401485004-2aa7c0b8c8f2?auto=format&fit=crop&w=800&q=80" },
+  { "id": 10, "title": "Bootcamp", "image": "https://images.unsplash.com/photo-1517964603305-11c0f6f66012?auto=format&fit=crop&w=800&q=80" },
+  { "id": 11, "title": "Pilates", "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" },
+  { "id": 12, "title": "Strength Training", "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" },
+  { "id": 13, "title": "Boxing", "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80" },
+  { "id": 14, "title": "Dance Fitness", "image": "https://images.unsplash.com/photo-1526401485004-2aa7c0b8c8f2?auto=format&fit=crop&w=800&q=80" },
+  { "id": 15, "title": "Cycling", "image": "https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?auto=format&fit=crop&w=800&q=80" },
+  { "id": 16, "title": "Outdoor Run", "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=800&q=80" },
+  { "id": 17, "title": "Core Training", "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" },
+  { "id": 18, "title": "Mobility Work", "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" },
+  { "id": 19, "title": "Recovery Yoga", "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" },
+  { "id": 20, "title": "Gym Basics", "image": "https://images.unsplash.com/photo-1581009137042-c552e485697a?auto=format&fit=crop&w=800&q=80" }
+]

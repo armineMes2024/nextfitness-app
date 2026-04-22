@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "John Carter",
+    "role": "Strength Coach",
+    "category": "Strength",
+    "image": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80",
+    "description": "Helps you build muscle and strength.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Emma Stone",
+    "role": "Yoga Trainer",
+    "category": "Yoga",
+    "image": "https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=80",
+    "description": "Improves flexibility and balance.",
+    "rating": 4
+  },
+  {
+    "id": 3,
+    "name": "Mike Tyson",
+    "role": "Boxing Coach",
+    "category": "Cardio",
+    "image": "https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=80",
+    "description": "Professional boxing training and cardio.",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "Sophia Lee",
+    "role": "Pilates Trainer",
+    "category": "Yoga",
+    "image": "https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=800&q=80",
+    "description": "Core strength and flexibility training.",
+    "rating": 4
+  },
+  {
+    "id": 5,
+    "name": "David Smith",
+    "role": "HIIT Coach",
+    "category": "Cardio",
+    "image": "https://images.unsplash.com/photo-1594737625785-cb6c3f78e8a6?auto=format&fit=crop&w=800&q=80",
+    "description": "High intensity workouts for fat burn.",
+    "rating": 5
+  },
+  {
+    "id": 6,
+    "name": "Olivia Brown",
+    "role": "Personal Trainer",
+    "category": "Strength",
+    "image": "https://images.unsplash.com/photo-1605296867424-35fc25c9213a?auto=format&fit=crop&w=800&q=80",
+    "description": "Custom fitness plans for your goals.",
+    "rating": 5
+  }
+]
